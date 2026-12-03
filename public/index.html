@@ -1,6 +1,103 @@
-<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Agente Shurman 007</title><style>*{box-sizing:border-box}body{margin:0;background:#101c20;color:#f3f1e7;font-family:Arial,sans-serif}main{max-width:1120px;padding:36px 42px;margin:auto}header{display:flex;justify-content:space-between;gap:20px;font:11px monospace;letter-spacing:2px;border-bottom:1px solid #45605d;padding-bottom:25px;color:#a6b9ae}.hero{padding:70px 0 45px;position:relative}.eyebrow{font:11px monospace;letter-spacing:2px;color:#b5c3a7}h1{font:clamp(56px,8vw,98px)/.98 Georgia,serif;letter-spacing:-3px;margin:22px 0}.code{color:#d9e9a3;white-space:nowrap}s{text-decoration-thickness:3px}.intro{font-size:19px;color:#b9c8c5}.status{font:12px monospace;color:#d9e9a3;margin-top:28px}.forecast{display:flex;justify-content:space-between;background:#d9e9a3;color:#172528;padding:30px 35px;border-radius:3px}.forecast .eyebrow{color:#344331}h2{font:32px Georgia,serif;margin:15px 0}.forecast p:last-child{font-size:13px;max-width:600px;line-height:1.6}.symbol{font-size:72px}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#45605d;margin:30px 0}.metrics article{background:#101c20;padding:25px 16px}.metrics span{display:block;color:#a6b9ae;font-size:12px}.metrics strong{display:block;font:42px Georgia,serif;margin-top:20px}.notes{display:grid;grid-template-columns:1fr 1.4fr;gap:70px;border-top:1px solid #45605d;padding:30px 0}.notes p{font-size:14px;line-height:1.8;color:#b9c8c5}summary{cursor:pointer;color:#d9e9a3}footer{border-top:1px solid #45605d;padding:25px 0;color:#93aaa2;font-size:12px;line-height:2}a{color:#d9e9a3}a:focus,summary:focus{outline:2px solid white;outline-offset:5px}@media(max-width:650px){main{padding:25px 22px}header{font-size:9px}.hero{padding-top:45px}.metrics{grid-template-columns:1fr 1fr}.notes{grid-template-columns:1fr;gap:15px}.forecast{padding:22px}.symbol{display:none}h2{font-size:26px}}
-.probability-section{padding:32px 0}.explain{font-size:13px;line-height:1.6;color:#b9c8c5}.prob-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0}.prob-card{padding:20px;background:#192c30;border:1px solid #45605d;border-radius:5px}.prob-card h3{margin:0;font:17px Georgia,serif}.prob-card strong{display:block;color:#d9e9a3;font:36px Georgia,serif;margin:16px 0}.prob-card progress{width:100%;height:9px;accent-color:#d9e9a3}.callout{padding:25px 30px;border:1px solid #7c9564;border-radius:5px}.callout h2{color:#d9e9a3}.callout p{line-height:1.6}h1{overflow-wrap:break-word}@media(max-width:650px){.prob-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.callout{padding:20px}.prob-card{padding:16px}}
-.stats-section .metrics{grid-template-columns:repeat(5,minmax(0,1fr))}.stats-section .metrics article{min-width:0}.stats-section{margin:30px 0 38px}.stats-heading{display:flex;align-items:end;justify-content:space-between;gap:16px}.stats-heading .eyebrow{margin:0}.stats-date{font-size:14px;color:#b9c8c5;margin:10px 0 0}.stats-refresh{font:11px monospace;color:#d9e9a3;letter-spacing:1px}.stats-section .metrics{margin:18px 0 8px}.stats-detail{color:#a6b9ae;font-size:13px;line-height:1.7}.historic-summary{border-top:1px solid #45605d;margin-top:24px;padding:23px 0 0}.historic-summary>p:nth-child(2){color:#d9e9a3;line-height:1.9;font-size:15px}.stats-hint{color:#a6b9ae;font-size:12px;line-height:1.6}@media(max-width:850px){.stats-section .metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.stats-section .metrics article:last-child{grid-column:1/-1}}@media(max-width:650px){.stats-heading{align-items:start;flex-direction:column;gap:8px}.stats-refresh{font-size:10px}}
-.call-list{display:grid;gap:10px;margin-top:20px}.call-list-card{border-top:1px solid #627766;padding:12px 0 4px;display:flex;justify-content:space-between;gap:15px;font-size:14px}.call-list-card strong{font-weight:600}.call-list-card span{opacity:.82}.call-list-empty{font-size:13px;opacity:.75}
-.refresh-action{margin-top:14px;padding:9px 14px;border:1px solid #7c9564;border-radius:4px;color:#d9e9a3;background:transparent;cursor:pointer;font:12px monospace}.refresh-action:disabled{opacity:.55;cursor:wait}.refresh-action:focus-visible{outline:2px solid #d9e9a3;outline-offset:3px}
-</style><body><main><header><span class="seal">S / OPERACIÓN SHURMANITO</span><span>EL CUARTEL GENERAL</span></header><section class="hero"><p class="eyebrow">CODOS, CAFÉ Y UN POCO DE FE.</p><h1>Agente<br>Shurman <span class="code" aria-label="cero cero siete"><s aria-hidden="true">0</s><span aria-hidden="true">07</span></span></h1><p class="intro">¡Ánimo, Shurmanito! Cada tema cuenta. Tú estudia, que aquí hacemos las cuentas.</p><div class="status" id="status">Cargando el informe…</div><button class="refresh-action" id="refresh-now" type="button">↻ Comprobar ahora</button></section><section class="forecast"><div><p class="eyebrow">LA BOLA DE CRISTAL</p><h2 id="forecast">Reservada por privacidad</h2><p id="forecast-description">Calculadora con ilusión: puede afinar las cuentas, pero todavía no adivina el futuro.</p></div><span class="symbol" aria-hidden="true">↗</span></section><section class="probability-section" aria-labelledby="prob-title"><p class="eyebrow" id="prob-title">¿QUÉ DÍAS TIENEN MÁS PAPELETAS?</p><p class="explain" id="prob-explain">Estimación del modelo: porcentaje de simulaciones en las que el turno cae ese día. No es una probabilidad comprobada.</p><div id="probabilities" class="prob-grid"><p>Las casillas aparecerán cuando haya una predicción disponible.</p></div><p class="explain" id="prob-footnote">Las cinco fechas con más peso y el resto, hasta sumar el 100 %. «Otras fechas» también incluye simulaciones fuera del calendario previsto.</p></section><section class="callout" aria-labelledby="call-title"><p class="eyebrow" id="call-title">EL PRÓXIMO LLAMAMIENTO</p><h2 id="call-range">Sin convocatoria futura identificada</h2><p id="call-date">Consulta el parte oficial para confirmar el llamamiento.</p><p class="explain">Rango anunciado por el tribunal. Pueden añadirse convocados anteriores pendientes; no implica que todos terminen ese día.</p><div class="call-list" id="call-list" aria-live="polite"></div></section><section class="stats-section" aria-labelledby="recent-title"><div class="stats-heading"><div><p class="eyebrow" id="recent-title">ÚLTIMA JORNADA REGISTRADA</p><p id="recent-date" class="stats-date">Consultando el parte oficial…</p></div><span class="stats-refresh">Actualización automática</span></div><div class="metrics" aria-label="Datos registrados en la última jornada"><article><span>Entradas</span><strong id="entries">—</strong></article><article><span>Ejercicios terminados</span><strong id="finished">—</strong></article><article><span>Retiradas</span><strong id="withdrawn">—</strong></article><article><span>Avance de la lista</span><strong id="advance">—</strong></article><article><span>Sin entrada registrada*</span><strong id="without-entry">—</strong></article></div><p id="recent-detail" class="stats-detail">Contabilizando las comunicaciones oficiales…</p><div class="historic-summary"><p class="eyebrow">RITMO HISTÓRICO · JORNADAS CERRADAS</p><p id="historical-means">Calculando medias…</p><p class="stats-hint">* Puestos consumidos en el tramo sin entrada registrada, no ausencias confirmadas. El avance de numeración incluye estos saltos; las medias excluyen sesiones abiertas.</p></div></section><section class="notes"><div><p class="eyebrow">ÚLTIMA ENTRADA AL EJERCICIO</p><h2 id="last-entered">—</h2><p>Último opositor cuya entrada figura en el seguimiento.</p><p class="eyebrow">ÚLTIMO EJERCICIO CON DESENLACE</p><h2 id="last">—</h2><p>Último número con finalización, retirada o exclusión anunciada.</p></div><div><p class="eyebrow">EL PARTE DEL CUARTEL</p><p>Datos agregados a partir de las comunicaciones oficiales, actualizados cuando llega un nuevo parte.</p><p>Aquí contamos lo que ha pasado. Lo que falta entre dos números puede tener más de una explicación.</p><details><summary>La letra pequeña de nuestra bola de cristal</summary><p>Se cuentan entradas, finales y retiradas explícitos, sin duplicar un opositor dentro de una jornada. Las jornadas sin apertura y cierre identificables se excluyen de las medias. El avance compara máximos observados entre jornadas y no mide personas examinadas. La bola de cristal distingue el día de la semana, da más peso al ritmo reciente y simula jornadas con ritmos distintos. El margen de preparación usa una fecha temprana del modelo y la siguiente sesión. Las tarjetas muestran por separado la distribución completa agrupada; no son porcentajes calibrados. Excluye festivos de Madrid salvo convocatoria expresa e incluye los jueves anunciados.</p></details></div></section><footer>Hecho con cariño para Shurmanito. Tú puedes con esto. 💚 · Proyecto independiente.<br><a href="https://www.registradores.org/el-colegio/oposiciones/seguimiento-oposicion?idOposicion=6" rel="noreferrer">El parte oficial ↗</a></footer></main><script src="app.js?v=20261124-1" defer></script></body></html>
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#aa151b">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="15 de diciembre de 2026. Adelante Shurmanito. Sin miedo a nada ni a nadie.">
+<title>15 de diciembre de 2026 — Agente Shurman</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--rojo:#aa151b;--rojo-oscuro:#710d13;--amarillo:#f1bf00;--tinta:#24120e;--marfil:#f5f0e2;--borde:rgba(36,18,14,.32);--mono:'DM Mono',ui-monospace,monospace;--display:'Archivo Black',Impact,'Arial Black',sans-serif;--serif:'Newsreader',Georgia,serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--rojo);color:var(--tinta);font-family:var(--mono);-webkit-font-smoothing:antialiased}button,a{font:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--tinta);outline-offset:5px}
+.top{min-height:133px;background:var(--rojo);color:var(--marfil);display:flex;align-items:flex-start;justify-content:space-between;padding:32px clamp(22px,5vw,88px);gap:24px}
+.wordmark{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit}
+.monogram{font-family:var(--display);font-size:38px;line-height:1;letter-spacing:-.11em}
+.brandtext{font-size:10px;line-height:1.55;letter-spacing:.15em;font-weight:500;text-transform:uppercase}
+.top-side{display:flex;flex-direction:column;align-items:flex-end;gap:8px;font-size:10px;line-height:1.4;letter-spacing:.11em;text-transform:uppercase;text-align:right}
+.top-side strong{color:var(--amarillo);font-weight:500}
+.poster{background:var(--amarillo);position:relative;min-height:clamp(650px,70vw,850px);overflow:hidden}
+.poster:before{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(90deg,transparent 0,transparent calc(25% - 1px),rgba(36,18,14,.13) calc(25% - 1px),rgba(36,18,14,.13) 25%);opacity:.3}
+.poster-inner{position:relative;width:min(100%,1800px);padding:clamp(25px,4vw,70px) clamp(22px,5vw,88px) clamp(38px,5vw,78px);margin:auto}
+.edition{display:flex;justify-content:space-between;align-items:center;gap:18px;border-top:2px solid var(--tinta);padding-top:12px;font-size:10px;letter-spacing:.17em;text-transform:uppercase;font-weight:500}
+.edition span:last-child{text-align:right}
+.date-layout{display:grid;grid-template-columns:minmax(0, 1fr) minmax(0, 1.07fr);align-items:end;column-gap:4%;margin-top:clamp(45px,6.8vw,95px)}
+.big-day{font-family:var(--display);font-size:clamp(230px,33vw,570px);line-height:.70;letter-spacing:-.03em;white-space:nowrap;transform:translateX(-.048em);font-variant-numeric:lining-nums;margin:0}
+.date-side{align-self:stretch;display:flex;flex-direction:column;justify-content:flex-end;min-width:0;padding-bottom:clamp(8px,2.4vw,29px)}
+.date-month{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(75px,9vw,162px);letter-spacing:-.075em;line-height:.81;overflow-wrap:normal;hyphens:none;margin:0 0 12px -5px}
+.date-year{font-family:var(--display);font-size:clamp(72px,9.5vw,175px);line-height:.9;letter-spacing:-.075em;margin:0}
+.date-connector{font-family:var(--serif);font-style:italic;font-size:clamp(20px,2.5vw,42px);line-height:1;margin:0 0 10px 0}
+.hero-rule{border:0;border-top:2px solid var(--tinta);margin:clamp(54px,8vw,115px) 0 18px}
+.hero-bottom{display:grid;grid-template-columns: minmax(0,1.08fr) minmax(0,.92fr);gap:40px;align-items:end}
+.message{font-family:var(--serif);font-size:clamp(38px,5.2vw,87px);line-height:.98;font-weight:600;letter-spacing:-.045em;margin:0;max-width:950px}
+.message span{display:block;font-weight:400;font-style:italic;font-size:.81em;margin-top:8px}
+.message-side{text-align:right;align-self:end;font-size:11px;line-height:1.9;letter-spacing:.09em;text-transform:uppercase;max-width:250px;justify-self:end}
+.message-side .line{display:block;width:38px;height:2px;background:var(--tinta);margin:0 0 18px auto}
+.lower{background:var(--rojo);color:var(--marfil);padding:clamp(45px,6vw,88px) clamp(22px,5vw,88px) 35px}
+.lower-inner{max-width:1625px;margin:0 auto}
+.lower-head{display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap;border-bottom:1px solid rgba(255,255,255,.5);padding-bottom:18px;margin-bottom:27px}
+.lower-head h2{margin:0;font:500 11px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.17em;color:#ffdfca}.lower-head span{font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.countdown{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;align-items:start}
+.unit{min-width:0;border-right:1px solid rgba(255,255,255,.4);padding:5px clamp(10px,2vw,38px)}.unit:first-child{padding-left:0}.unit:last-child{border-right:0}
+.unit strong{display:block;font:400 clamp(58px,8vw,138px)/.95 var(--serif);letter-spacing:-.075em;font-variant-numeric:tabular-nums}.unit span{display:block;margin-top:14px;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#ffd2b2}
+.countdown-note{font-size:10px;color:#ffdfca;letter-spacing:.06em;line-height:1.9;margin:27px 0 0}
+.footer{margin-top:clamp(65px,8vw,130px);border-top:1px solid rgba(255,255,255,.38);padding-top:22px;display:flex;justify-content:space-between;gap:25px;align-items:center;font-size:10px;line-height:1.7;letter-spacing:.07em;color:#ffe8d6}
+.footer a{color:inherit;text-underline-offset:4px}.footer .end{font-family:var(--serif);font-size:23px;font-style:italic;letter-spacing:0}
+@media (max-width:960px){.top{min-height:105px}.poster{min-height:0}.date-layout{grid-template-columns:1fr;gap:26px;margin-top:60px}.big-day{font-size:clamp(240px,55vw,490px)}.date-side{padding-bottom:0}.date-month{font-size:clamp(72px,13vw,140px);margin-left:0}.date-year{font-size:clamp(85px,15vw,150px)}.date-connector{font-size:32px}.hero-bottom{grid-template-columns:1fr;gap:24px}.message-side{display:none}.hero-rule{margin-top:55px}.poster-inner{padding-bottom:75px}}
+@media (max-width:560px){.top{min-height:96px;padding:24px 20px}.monogram{font-size:31px}.brandtext{font-size:9px}.top-side{font-size:9px;max-width:118px}.poster-inner{padding:24px 20px 62px}.edition{font-size:9px;letter-spacing:.07em;gap:10px}.date-layout{margin-top:68px;gap:34px}.big-day{font-size:min(67vw,350px);letter-spacing:-.03em;transform:translateX(-.05em)}.date-month{font-size:clamp(64px,18vw,100px);letter-spacing:-.07em}.date-year{font-size:clamp(78px,22vw,115px)}.date-connector{font-size:24px}.hero-rule{margin-top:72px;margin-bottom:21px}.message{font-size:clamp(39px,11vw,60px);line-height:1}.message span{font-size:.77em;margin-top:13px}.lower{padding:45px 20px 25px}.lower-head h2{font-size:10px}.lower-head span{font-size:9px}.countdown{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}.unit{border-right:0;padding:0 10px 15px 0;border-bottom:1px solid rgba(255,255,255,.3)}.unit:nth-child(even){padding-left:22px}.unit strong{font-size:clamp(72px,20vw,105px)}.unit span{margin-top:5px}.footer{align-items:flex-start;flex-direction:column;gap:10px}.footer .end{font-size:21px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="wordmark" href="#inicio" aria-label="Agente Shurman, volver al principio"><span class="monogram" aria-hidden="true">S/</span><span class="brandtext">Agente<br>Shurman</span></a>
+  <div class="top-side"><span>Operación final</span><strong>15 / 12 / 2026</strong></div>
+</header>
+<main id="inicio">
+<section class="poster" aria-labelledby="fecha">
+ <div class="poster-inner">
+  <div class="edition"><span>Edición extraordinaria</span><span>15 de diciembre de 2026</span></div>
+  <div class="date-layout" id="fecha" aria-label="15 de diciembre de 2026.">
+    <h1 class="big-day" aria-hidden="true">15</h1>
+    <div class="date-side" aria-hidden="true"><p class="date-connector">de</p><p class="date-month">diciembre</p><p class="date-connector">de</p><p class="date-year">2026.</p></div>
+  </div>
+  <hr class="hero-rule">
+  <div class="hero-bottom"><p class="message">Adelante Shurmanito.<span>Sin miedo a nada ni a nadie.</span></p><div class="message-side" aria-hidden="true"><span class="line"></span>La fecha está fijada.<br>La cuenta atrás ha comenzado.</div></div>
+ </div>
+</section>
+<section class="lower" aria-labelledby="cuenta-titulo"><div class="lower-inner">
+ <div class="lower-head"><h2 id="cuenta-titulo">Hasta el 15 de diciembre</h2><span>Hora peninsular española</span></div>
+ <div class="countdown" id="countdown" aria-label="Cuenta atrás hasta el comienzo del 15 de diciembre de 2026, hora de Madrid">
+  <div class="unit"><strong id="d">—</strong><span>Días</span></div>
+  <div class="unit"><strong id="h">—</strong><span>Horas</span></div>
+  <div class="unit"><strong id="m">—</strong><span>Minutos</span></div>
+  <div class="unit"><strong id="s">—</strong><span>Segundos</span></div>
+ </div>
+ <p class="countdown-note" id="countdown-note">Cuenta atrás hasta las 00:00 del 15 de diciembre (Madrid). No representa la hora del examen.</p>
+ <footer class="footer"><span>HECHO PARA SHURMANITO · UNA FECHA QUE NO SE OLVIDA</span><span class="end">A por ello.</span></footer>
+</div></section>
+</main>
+<script>
+(function(){
+ 'use strict';
+ const target=Date.parse('2026-12-15T00:00:00+01:00');
+ const ids=['d','h','m','s'];
+ const fields=ids.map(id=>document.getElementById(id));
+ const label=document.getElementById('countdown-note');
+ function update(){
+  const delta=Math.max(0,target-Date.now());
+  const days=Math.floor(delta/86400000);
+  const hours=Math.floor(delta/3600000)%24;
+  const minutes=Math.floor(delta/60000)%60;
+  const seconds=Math.floor(delta/1000)%60;
+  [days,hours,minutes,seconds].forEach((value,i)=>fields[i].textContent=String(value).padStart(2,'0'));
+  if(delta===0){label.textContent='Ha llegado el 15 de diciembre. Adelante, Shurmanito.';}
+ }
+ update();setInterval(update,1000);
+})();
+</script>
+</body>
+</html>
