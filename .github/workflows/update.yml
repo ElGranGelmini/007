@@ -1,11 +1,6 @@
 name: Publicar cierre temporal
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/update.yml'
-      - 'public/**'
 permissions:
   contents: read
 concurrency:
