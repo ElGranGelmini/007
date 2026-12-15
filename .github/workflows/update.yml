@@ -1,11 +1,6 @@
 name: Publicar cita de Nathanael Greene
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/update.yml'
-      - 'public/index.html'
 permissions:
   contents: read
 concurrency:
