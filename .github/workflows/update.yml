@@ -1,6 +1,11 @@
-name: Publicar cierre temporal
+name: Publicar cita de Nathanael Greene
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update.yml'
+      - 'public/index.html'
 permissions:
   contents: read
 concurrency:
@@ -11,9 +16,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Comprobar cierre
+      - name: Comprobar cita
         run: |
-          grep -q 'El cuartel queda en pausa' public/index.html
+          grep -q 'We fight, get beat, rise, and fight again' public/index.html
+          grep -q 'Nathanael Greene' public/index.html
           grep -q 'noindex, nofollow, noarchive' public/index.html
           ! grep -Eq 'data\.js|app\.js' public/index.html
       - uses: actions/upload-pages-artifact@v3
