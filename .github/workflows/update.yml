@@ -1,4 +1,4 @@
-name: Publicar portada de Shurmanito
+name: Publicar cierre temporal
 on:
   workflow_dispatch:
   push:
@@ -6,14 +6,11 @@ on:
     paths:
       - '.github/workflows/update.yml'
       - 'public/**'
-
 permissions:
   contents: read
-
 concurrency:
   group: shurman-pages
   cancel-in-progress: false
-
 jobs:
   publish:
     runs-on: ubuntu-latest
@@ -25,17 +22,11 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Comprobar portada
-        shell: bash
+      - name: Comprobar cierre
         run: |
-          test -s public/index.html
-          grep -q '15 de diciembre de 2026' public/index.html
-          grep -q 'Adelante Shurmanito' public/index.html
-          grep -q 'Sin miedo a nada ni a nadie' public/index.html
-          if grep -Eq 'data\.js|app\.js' public/index.html; then
-            echo 'La portada no debe cargar el seguimiento anterior'
-            exit 1
-          fi
+          grep -q 'El cuartel queda en pausa' public/index.html
+          grep -q 'noindex, nofollow, noarchive' public/index.html
+          ! grep -Eq 'data\.js|app\.js' public/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
